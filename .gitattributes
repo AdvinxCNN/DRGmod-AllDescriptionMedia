@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.gif binary -filter
+*.png binary -filter
+*.jpg binary -filter
+*.jpeg binary -filter
+*.webp binary -filter
